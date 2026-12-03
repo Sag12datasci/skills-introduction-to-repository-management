@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py                  @Sag12datasci
+/src/backend/database.py     @Sag12datasci
+/src/backend/routers/auth.py @Sag12datasci
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/                @Sag12datasci
