@@ -22,3 +22,6 @@ htmlcov/
 # Staff computer files
 .DS_Store
 Thumbs.db
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
